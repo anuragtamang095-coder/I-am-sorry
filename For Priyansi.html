@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Priyansi</title>
+<meta name="claude:search" content="A two-page Christmas apology card for Priyansi. A sealed envelope with a red wax seal opens to a handwritten letter lit by a candle in a dark room.">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);background:#132529}
+*{box-sizing:border-box;margin:0}
+body{font-family:Kalam,'Comic Sans MS',cursive;color:#f3ead8}
+body.night,:root:has(.night){background:#0e0b0a}
+main{display:flex;position:absolute;inset:0 0 auto;min-height:100vh;padding:36px 20px;flex-direction:column;align-items:center;justify-content:center;gap:34px;opacity:0;visibility:hidden;transform:scale(1.12);filter:blur(8px);transition:opacity 1.8s,visibility 1.8s,transform 1.8s,filter 1.8s}
+main:not(.on){height:100vh;min-height:0;overflow:hidden}
+:root,body{transition:background-color 1.8s}
+body{min-height:100vh}
+main.on{opacity:1;visibility:visible;transform:none;filter:none}
+.env{transition:transform 1s}
+.env.open{transform:translateY(-16px) rotate(0)}
+.snow{position:fixed;top:-10px;border-radius:50%;background:#fff;pointer-events:none;z-index:2;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,110vh)}}
+#last{font-size:1.4rem;text-align:center;opacity:0;transition:opacity 3s}
+.done #last{opacity:1}
+h1{font-weight:400;font-size:2rem;text-align:center;line-height:1.4;transform:rotate(-2deg)}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+button:focus-visible{outline:2px dashed #f3ead8;outline-offset:6px}
+.env{position:relative;width:min(340px,100%);aspect-ratio:3/2;background:#e8dcc0;color:#2d2620;box-shadow:3px 14px 24px #0007;transform:rotate(2deg);perspective:700px;padding:0}
+.env:before{content:"";position:absolute;inset:0;background:#dccda9;clip-path:polygon(0 100%,50% 48%,100% 100%)}
+.flap{position:absolute;inset:0 0 38%;background:#d5c49d;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s}
+.open .flap{transform:rotateX(180deg)}
+.seal{position:absolute;left:calc(50% - 30px);top:calc(62% - 34px);width:60px;height:58px;border-radius:47% 53% 50% 46%/52% 46% 54% 48%;background:#9e2b25;box-shadow:inset 0 0 0 6px #8a221d,1px 3px 4px #0006;color:#e9b9a8;font-size:1.7rem;line-height:56px;transition:opacity .3s}
+.open .seal{opacity:0}
+.to{position:absolute;left:0;right:0;bottom:8%;font-size:1.5rem}
+.small{font-weight:300;opacity:.85}
+.candle{position:relative;width:26px;height:64px;margin-top:34px;background:linear-gradient(90deg,#cbbd9f,#efe4ca,#b9aa8c);border-radius:4px}
+.candle:before{content:"";position:absolute;left:7px;top:-30px;width:12px;height:26px;border-radius:50% 50% 45% 45%/70% 70% 30% 30%;background:#ffc15a;box-shadow:0 0 30px 12px #ff962840,0 40px 160px 90px #ff962818;animation:f 1.3s ease-in-out infinite alternate}
+@keyframes f{40%{transform:scale(.92,1.06) skewX(3deg)}to{transform:scale(1.04,.96) skewX(-2deg)}}
+article{width:min(440px,100%);padding:30px 24px 34px;background:repeating-linear-gradient(transparent 0 33px,#8a9bb055 33px 34px) 0 30px,#eadfc6;color:#27211c;font-size:1.15rem;line-height:34px;transform:rotate(-.7deg);box-shadow:0 0 60px #ff962822,4px 16px 30px #000a}
+article p{margin-bottom:34px}
+article .sign{text-align:right;margin:0}
+.candle{border:0;padding:0;flex:none}
+.candle:before{opacity:0;transition:opacity 1.2s}
+.lit .candle:before{opacity:1}
+article,#back{opacity:0;visibility:hidden;transition:opacity 1.5s,visibility 1.5s}
+.lit article,.lit #back{opacity:1;visibility:visible}
+.lit #hint{display:none}
+article span{opacity:0}
+article span.on{opacity:1}
+#card{gap:14px}
+#card h1{animation:ink 2.8s ease-out both}
+@keyframes ink{from{clip-path:inset(-20% 100% -20% 0)}to{clip-path:inset(-20% -5% -20% 0)}}
+.window{width:min(300px,82%);border:10px solid #6b452f;border-bottom-width:16px;border-radius:150px 150px 4px 4px;overflow:hidden;box-shadow:0 0 0 3px #3f281b,0 0 70px #ffb95a26,0 16px 30px #0008;line-height:0}
+.window svg{width:100%;height:auto}
+.glow{animation:warm 2.4s ease-in-out infinite alternate}
+@keyframes warm{to{opacity:.55}}
+#card .env{width:min(270px,78%);margin-top:-44px;z-index:1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="card" class="on">
+ <h1>Merry Christmas,<br>Priyansi</h1>
+ <div class="window" aria-hidden="true"><svg viewBox="0 0 300 290">
+  <rect width="300" height="290" fill="#111c3d"/>
+  <circle cx="215" cy="70" r="24" fill="#f6e7b4"/><circle cx="204" cy="63" r="22" fill="#111c3d"/>
+  <g fill="#fff"><circle cx="60" cy="60" r="1.5"/><circle cx="110" cy="35" r="1"/><circle cx="90" cy="105" r="1.2"/><circle cx="260" cy="130" r="1.3"/><circle cx="160" cy="90" r="1"/></g>
+  <path d="M0 215Q80 165 170 205T300 190V290H0Z" fill="#8fa4c4"/>
+  <path d="M40 130l24 42H52l24 40H4l24-40H16zM265 150l18 32h-9l18 32h-54l18-32h-9z" fill="#173a32"/>
+  <path d="M0 245Q110 195 200 235T300 232V290H0Z" fill="#e4ebf5"/>
+  <path d="M135 190h62v45h-62z" fill="#4a2f2a"/><path d="M126 194l40-34 40 34z" fill="#f4f7fc"/>
+  <rect class="glow" x="156" y="204" width="18" height="18" fill="#ffc65c"/>
+  <path d="M150 0V290M0 140H300" stroke="#6b452f" stroke-width="7"/>
+ </svg></div>
+ <button class="env" id="open" aria-label="Open the letter for Priyansi">
+  <span class="flap"></span><span class="seal">♥</span><span class="to">For Priyansi</span>
+ </button>
+ <p class="small">There’s a letter for you on the windowsill.</p>
+</main>
+<main id="sorry">
+ <button class="candle" id="wick" aria-label="Light the candle"></button>
+ <p class="small" id="hint">Tap the candle to light it.</p>
+ <article>
+  <p>Priyansi,</p>
+  <p>I’m sorry. Truly, for everything, and for the hurt I caused you.</p>
+  <p>You are my everything. You gave me a love that nobody had ever shown me.</p>
+  <p>I know a card can’t fix it. I want to show you I mean this by what I do from here.</p>
+  <p>Please don’t leave me. Take all the time you need. I’m just hoping there’s still a place for me with you.</p>
+  <p class="sign">Yours, with all my love</p>
+ </article>
+ <p id="last">I’ll keep a light on for you, Priyansi.</p>
+ <button class="small" id="mute">Music on or off</button>
+ <button class="small" id="back">Fold the letter back up</button>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const chars=[];let timer;
+document.querySelectorAll('article p').forEach(p=>{const t=p.textContent;p.textContent='';for(const c of t){const s=document.createElement('span');s.textContent=c;p.appendChild(s);chars.push(s)}});
+function write(i){if(i>=chars.length){$('sorry').classList.add('done');return}chars[i].classList.add('on');const c=chars[i].textContent;timer=setTimeout(()=>write(i+1),'.,'.includes(c)?420:55)}
+let ac,tune,muted=false,n=0;
+const notes=[659,523,440,523,587,494,392,494,523,440,349,440,494,415,330,0];
+function play(){const f=notes[n++%notes.length];if(!f||muted)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.09,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+2.2);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+2.3)}
+function music(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();clearInterval(tune);n=0;play();tune=setInterval(play,750)}catch(e){}}
+$('mute').onclick=()=>muted=!muted;
+for(let i=0;i<35;i++){const f=document.createElement('i'),z=2+Math.random()*4;f.className='snow';f.setAttribute('aria-hidden','true');f.style.cssText=`left:${Math.random()*95}%;width:${z}px;height:${z}px;opacity:${.2+Math.random()*.5};animation-duration:${10+Math.random()*14}s;animation-delay:-${Math.random()*20}s`;document.body.appendChild(f)}
+function reset(){clearTimeout(timer);clearInterval(tune);$('sorry').classList.remove('lit','done');chars.forEach(s=>s.classList.remove('on'))}
+$('wick').onclick=()=>{if($('sorry').classList.contains('lit'))return;$('sorry').classList.add('lit');music();if(matchMedia('(prefers-reduced-motion:reduce)').matches)chars.forEach(s=>s.classList.add('on'));else timer=setTimeout(()=>write(0),1400)};
+function route(){reset();const s=location.hash==='#letter';$('sorry').classList.toggle('on',s);$('card').classList.toggle('on',!s);if(!s)$('open').classList.remove('open');document.body.classList.toggle('night',s);document.body.style.background=s?'#0e0b0a':'';scrollTo(0,0)}
+$('open').onclick=()=>{$('open').classList.add('open');setTimeout(()=>location.hash='letter',1000)};
+$('back').onclick=()=>location.hash='card';
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
